@@ -12,15 +12,15 @@
         "doctrine/doctrine-migrations-bundle": "^4.0.0",
         "doctrine/orm": "^3.4",
         "symfony/console": "8.1.*",
-        "symfony/dom-crawler": "8.1.*",
+        "symfony/dom-crawler": "8.2.*",
         "symfony/dotenv": "8.1.*",
         "symfony/flex": "^2.7.1",
         "symfony/framework-bundle": "8.1.*",
         "symfony/http-client": "8.1.*",
-        "symfony/runtime": "8.1.*",
+        "symfony/runtime": "8.2.*",
         "symfony/yaml": "8.1.*",
         "ext-dom": "*",
-        "symfony/css-selector": "8.1.*"
+        "symfony/css-selector": "8.2.*"
     },
     "require-dev": {
         "doctrine/doctrine-fixtures-bundle": "^4.1",
